@@ -29,10 +29,6 @@ An automated recruitment pipeline that:
 
 ![Airtable View](screenshots/airtable.png)
 
-## Workflow Execution
-
-![Execution View](screenshots/execution.png)
-
 ## Architecture
 
 ```
@@ -86,8 +82,7 @@ resume-parser-airtable/
 │   └── sample-applicant.json # Example parsed output
 └── screenshots/
     ├── n8n_workflow.png      # Workflow overview
-    ├── airtable.png          # Airtable applicant view
-    └── execution.png         # Execution results
+    └── airtable.png          # Airtable applicant view
 ```
 
 ## Tech Stack
