@@ -1,0 +1,39 @@
+{
+  "generated_at": "2025-12-10T12:00:00Z",
+  "description": "Example of parsed applicant data from the workflow",
+  "applicant": {
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "phone": "(555) 123-4567",
+    "workExperience": [
+      {
+        "title": "Warehouse Associate",
+        "company": "ABC Logistics",
+        "dates": "2022-2024",
+        "responsibilities": [
+          "Managed inventory using barcode scanning systems",
+          "Operated forklift and pallet jacks",
+          "Processed 200+ orders daily"
+        ]
+      },
+      {
+        "title": "Stock Clerk",
+        "company": "Retail Store Inc",
+        "dates": "2020-2022",
+        "responsibilities": [
+          "Restocked shelves and maintained inventory levels",
+          "Assisted customers with product location",
+          "Performed daily inventory counts"
+        ]
+      }
+    ],
+    "highlights": [
+      "Forklift certified",
+      "5+ years warehouse experience",
+      "Bilingual (English/Spanish)",
+      "Clean driving record"
+    ],
+    "resumeUrl": "https://drive.google.com/uc?id=EXAMPLE_FILE_ID&export=download",
+    "gmailId": "example-gmail-id-12345"
+  }
+}
